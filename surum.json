@@ -1,7 +1,7 @@
 {
-    "kod":  9,
-    "ad":  "1.8",
-    "apk":  "https://georehber.com/georehbertv/georehber-tv-9.apk",
-    "sha256":  "c7960a867dd18546b683224759002e7ba627f04bc234195208df65720d744914",
-    "notlar":  "Yeni tasarım: belirgin kart kenarları, simgeli bölümler, büyümeyen seçim halkası ve temaya uyan pencereler. Tema düğmesi üst çubukta. Güncellemeler ana ekran her açıldığında denetleniyor."
+    "kod":  10,
+    "ad":  "1.9",
+    "apk":  "https://georehber.com/georehbertv/georehber-tv-10.apk",
+    "sha256":  "d839688db25e14cabdd0207560fe868909434c3e923160bb43fcce81933b0665",
+    "notlar":  "Yeni ana ekran: büyük Uydu kartı, büyük saat, okunaklı yazılar ve zeminde Ağrı Dağı\u0027nın yükselti haritası. Ayarlar sağdan açılan panelde. Uygulamadan dönünce seçim yerinde kalıyor."
 }
