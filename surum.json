@@ -1,7 +1,7 @@
 {
-    "kod":  13,
-    "ad":  "1.12",
-    "apk":  "https://tv.yanmazstudio.com/georehber-tv-13.apk",
-    "sha256":  "875518cf085b227348687e34761a4eb2f7e73a9b7da4ed60867190f5dbef4004",
-    "notlar":  "Telefon kumandasına Fare modu geldi: tarayıcıda imleci parmağınızla hızlıca gezdirin, dokunarak tıklayın, sayfayı kaydırın. Geri\u0027ye basılı tutmak TV Bro\u0027da kaybolan fareyi geri getirir."
+    "kod":  14,
+    "ad":  "1.13",
+    "apk":  "https://tv.yanmazstudio.com/georehber-tv-14.apk",
+    "sha256":  "44c01192b249af81e92e643331877a30b319bcb1b349a5cf515847ebb3802685",
+    "notlar":  "Koyu temada fare imleci artık beyaz ve daha belirgin."
 }
