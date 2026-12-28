@@ -1,4 +1,4 @@
-// georehber.com ile ayni tema kaydi ('theme' = 'light' | 'dark'); sitede secilen tema burada da gecerli.
+// Secilen tema bu tarayicida saklanir ('theme' = 'light' | 'dark').
 (function () {
   var b = document.body;
   function uygula(t) {
