@@ -1,7 +1,7 @@
 {
-    "kod":  12,
-    "ad":  "1.11",
-    "apk":  "https://tv.yanmazstudio.com/georehber-tv-12.apk",
-    "sha256":  "f41774a2791452ba404b99af4c69cd756c2f3e114e5e1516289d0697bcaac0f8",
-    "notlar":  "GeoRehber TV\u0027nin yeni adresi: tv.yanmazstudio.com. Güncellemeler ve telefon QR kodu artık bu adresi kullanır."
+    "kod":  13,
+    "ad":  "1.12",
+    "apk":  "https://tv.yanmazstudio.com/georehber-tv-13.apk",
+    "sha256":  "875518cf085b227348687e34761a4eb2f7e73a9b7da4ed60867190f5dbef4004",
+    "notlar":  "Telefon kumandasına Fare modu geldi: tarayıcıda imleci parmağınızla hızlıca gezdirin, dokunarak tıklayın, sayfayı kaydırın. Geri\u0027ye basılı tutmak TV Bro\u0027da kaybolan fareyi geri getirir."
 }
