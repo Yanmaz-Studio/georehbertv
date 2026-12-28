@@ -1,7 +1,7 @@
 {
-    "kod":  11,
-    "ad":  "1.10",
-    "apk":  "https://georehber.com/georehbertv/georehber-tv-11.apk",
-    "sha256":  "f89b2dddbcf1fe185206497ff9db3cb707d4e1916e7a81b76dc9efc6b6f771b9",
-    "notlar":  "Telefon kumandası yenilendi: her şey tek ekranda, hızlı aç şeridi, basılı tutunca hızlı gezinme, bağlantı durumu."
+    "kod":  12,
+    "ad":  "1.11",
+    "apk":  "https://tv.yanmazstudio.com/georehber-tv-12.apk",
+    "sha256":  "f41774a2791452ba404b99af4c69cd756c2f3e114e5e1516289d0697bcaac0f8",
+    "notlar":  "GeoRehber TV\u0027nin yeni adresi: tv.yanmazstudio.com. Güncellemeler ve telefon QR kodu artık bu adresi kullanır."
 }
